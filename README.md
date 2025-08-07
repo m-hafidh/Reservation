@@ -34,3 +34,28 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Installation de Prisma sur notre projet 
+npm install prisma --save-dev
+
+## la commande pour initialiser un provider (SqlLite)
+npx prisma init --datasource-provider sqlite
+
+## Apres la creation du model
+# on va migrer notre model apres on va lui donner un nom
+npx prisma migrate dev  
+
+# on install le react hook form et yup pour la validation de données
+npm i react-hook-form @hookform/resolvers yup
+
+# On install le node Mailer de l'envoie des emails
+npm install nodemailer @react-email/render @types/nodemailer
+
+
+## Installer les composant de l'email
+npm install @react-email/components
+
+
+
+
+
